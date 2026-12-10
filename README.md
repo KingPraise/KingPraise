@@ -1,93 +1,49 @@
-<!-- Banner -->
-<p align="center">
-  <img src="https://placehold.co/1000x220/0ea5a4/ffffff?text=King+Praise+%E2%80%93+Full+Stack+Engineer+%7C+React+%E2%80%A2+Next.js+%E2%80%A2+Node+%E2%80%A2+Web3" alt="King Praise – Full Stack Engineer" />
-</p>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F294A,100:1E56A0&height=170&section=header&text=Taiwo%20King%20Praise&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Senior%20Backend%20%26%20Full-Stack%20Engineer%20%7C%20TypeScript%2C%20NestJS%2C%20PostgreSQL%20%26%20AI%20Systems&descSize=14&descAlignY=60" alt="King Praise Header" />
+</div>
 
+### Hey there, I'm King Praise
 
-# 👋 Hey there, I’m **King Praise**
+I'm a Senior Backend and Full-Stack Engineer based in Lagos, Nigeria, focused on building scalable server-side systems, production AI pipelines, and security-critical web applications.
 
-I’m a **Full Stack Engineer** who builds fast, scalable, production-ready systems across Web2 and Web3.  
-I focus on **clean architecture, performance, maintainability, and user-first engineering**.
-
-If it needs to be elegant, reliable, and fast — that’s my playground.
+I care about clean architecture, strict type safety, predictable data modeling, and shipping software that solves real operational bottlenecks without unnecessary complexity.
 
 ---
 
-## 🔭 What I’m Working On  
-- Real-time dashboards using **Next.js, Zustand, WebSockets**  
-- Scalable backends with **Node.js + TypeScript + PostgreSQL/MongoDB**  
-- Web3 features (wallet connections, token flows, NFT rendering)  
-- High-performance API architectures for fintech, crypto, and marketplaces  
+### What I Build
+
+- **Production AI & Agentic Systems:** Multi-tenant LLM pipelines, structured JSON extraction, pre-LLM PII redaction guardrails, and autonomous developer/procurement agents (`Gemini API`, `OpenAI`, `Node.js`, `TypeScript`).
+- **Backend & API Architecture:** Modular REST and event-driven services, JWT/RBAC authentication with refresh token rotation, rate limiting, and append-only audit trails (`NestJS`, `Express`, `PostgreSQL`, `Prisma`, `Redis`, `PHP Laravel`).
+- **Full-Stack & Enterprise Web Platforms:** Multi-tenant SaaS dashboards, institutional portals, CRM/CTI integrations, and financial workflows (`React`, `Next.js`, `Tailwind CSS`).
+- **Cloud, Testing & CI/CD:** Automated test suites (`Vitest`, `Jest`, `Supertest`), containerized deployments, and automated pipelines (`AWS`, `Docker`, `GitHub Actions`).
 
 ---
 
-## 🌱 What I’m Learning  
-- Advanced Web3 architecture (Ethers.js, wagmi, AppKit)  
-- Caching, workers & distributed backend design  
-- Deployment workflows on **AWS, GCP, Docker**  
-- Frontend & backend performance profiling  
+### Featured Systems
+
+| Project | Focus | Stack |
+| :--- | :--- | :--- |
+| **[Veriflow AI Engine](https://github.com/KingPraise/veriflow-ai-engine)** | Multi-tenant AI compliance & document analysis API with pre-LLM PII redaction, RBAC, refresh-token reuse detection, and CI E2E tests | `NestJS` `TypeScript` `PostgreSQL` `Prisma` `Gemini` |
+| **[CartWeave Agent](https://github.com/KingPraise/cartweave-agent)** | Multi-merchant AI procurement & automated checkout orchestration engine | `Node.js` `TypeScript` `AI Agents` `PayPal API` |
+| **[Dynasty Guard](https://github.com/KingPraise/paypal-agentic-guard)** | AI agent security firewall & transaction guardrail layer for autonomous financial workflows | `TypeScript` `Security` `AI Guardrails` |
+| **[SevZero SRE Agent](https://github.com/KingPraise/sevzero-sre-agent)** | Autonomous Site Reliability Engineering agent for incident triage & root-cause diagnostics | `Atlassian Forge` `TypeScript` `Gemini` |
+| **[ALAT Sabi](https://github.com/KingPraise/Alat-Sabi)** | Conversational WhatsApp merchant ledger & interactive chat workflow engine | `TypeScript` `React` `Conversational UI` |
 
 ---
 
-## 👯 Let’s Collaborate  
-I’m open to roles in:
+### Core Stack
 
-- **Full-stack engineering**  
-- **Frontend (React/Next.js) engineering**  
-- **Backend (Node.js/TypeScript) engineering**  
-- **Web3 & dApp development**  
-- Contract, remote, hybrid, or long-term roles  
-
-If it’s challenging and technical, I’m interested.
+- **Backend & Data:** TypeScript, Node.js, NestJS, Express.js, PostgreSQL, Prisma, Redis, MongoDB, MySQL, PHP, Laravel
+- **AI & Automation:** Gemini API, OpenAI API, Structured Outputs, PII Redaction, Autonomous Agents, Webhooks, n8n
+- **Frontend:** React, Next.js, Tailwind CSS, Zustand
+- **Security, Testing & DevOps:** JWT, OAuth, RBAC, Vitest, Jest, Supertest, GitHub Actions CI/CD, Docker, AWS (EC2, S3, SES, Route53)
 
 ---
 
-## 💬 Ask Me About  
-- TypeScript, React, Next.js, Tailwind, Zustand  
-- Node.js, Express, NestJS, PostgreSQL, MongoDB  
-- Web3 integrations: Ethers.js, wagmi, WalletConnect  
-- Real-time systems (WebSockets, Streaming APIs)  
-- Clean architecture and scalable system design  
+### Connect
 
----
+- **LinkedIn:** [linkedin.com/in/taiwo-king-praise](https://www.linkedin.com/in/taiwo-king-praise/)
+- **Email:** [kingpraise15@gmail.com](mailto:kingpraise15@gmail.com)
+- **GitHub:** [github.com/KingPraise](https://github.com/KingPraise)
 
-## 🛠 Tech Stack  
-
-### **Frontend**
-React • Next.js • TypeScript • TailwindCSS • Zustand • shadcn/ui
-
-### **Backend**
-Node.js • Express.js • NestJS • REST • GraphQL • PostgreSQL • MongoDB • Redis
-
-### **Web3**
-Ethers.js • Web3.js • wagmi • WalletConnect • AppKit
-
-### **DevOps**
-Docker • GitHub Actions • Vercel • AWS • GCP • DigitalOcean
-
----
-
-## 📫 Reach Me  
-- **Email:** kingpraise15@gmail.com  
-- **LinkedIn:** https://www.linkedin.com/in/king-praise-2185b6209/  
-- **GitHub:** https://github.com/KingPraise
-
----
-
-## 😄 Pronouns  
-**he/him**
-
----
-
-## ⚡ Fun Fact  
-When I’m not coding, I’m behind a keyboard — literally.  
-I’m a **professional pianist**, and the discipline and creativity from music drive how I engineer software.
-
----
-
-## 📊 GitHub Stats  
-![King Praise's GitHub stats](https://github-readme-stats.vercel.app/api?username=KingPraise&show_icons=true&theme=radical)
-
----
-
-## ✨ Let's Build Something Great Together!
+*When I'm not shipping backend systems, I'm behind a piano keyboard as a performing musician.*
