@@ -1,5 +1,5 @@
-# Taiwo King Praise
-**Senior Backend & Full-Stack Engineer** | TypeScript, NestJS, PostgreSQL & AI Systems  
+![Taiwo King Praise](./banner.svg)
+
 Lagos, Nigeria (Remote) · [Email](mailto:kingpraise15@gmail.com) · [LinkedIn](https://www.linkedin.com/in/king-praise-2185b6209/) · [GitHub](https://github.com/KingPraise)
 
 ---
